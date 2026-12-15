@@ -20,6 +20,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.2.5 | [`v1.2.5`](https://github.com/chainguard-actions/devops-infra-action-pull-request/tree/v1.2.5) | [`d688e76`](https://github.com/devops-infra/action-pull-request/commit/d688e764d6246a13e665fc9bb0335e2de3c82d31) | [`HARDENING.md`](https://github.com/chainguard-actions/devops-infra-action-pull-request/blob/v1.2.5/HARDENING.md) |
 | v1.3.0 | [`v1.3.0`](https://github.com/chainguard-actions/devops-infra-action-pull-request/tree/v1.3.0) | [`aa7651a`](https://github.com/devops-infra/action-pull-request/commit/aa7651a994452de96d97c764dd4976cf88be8778) | [`HARDENING.md`](https://github.com/chainguard-actions/devops-infra-action-pull-request/blob/v1.3.0/HARDENING.md) |
 | v1.4.0 | [`v1.4.0`](https://github.com/chainguard-actions/devops-infra-action-pull-request/tree/v1.4.0) | [`1d8aa3c`](https://github.com/devops-infra/action-pull-request/commit/1d8aa3c4a6060a1410641f700f91353af65cc94b) | [`HARDENING.md`](https://github.com/chainguard-actions/devops-infra-action-pull-request/blob/v1.4.0/HARDENING.md) |
+| v1.4.1 | [`v1.4.1`](https://github.com/chainguard-actions/devops-infra-action-pull-request/tree/v1.4.1) | [`ab8ee19`](https://github.com/devops-infra/action-pull-request/commit/ab8ee19ab00ab23cb737a2430ea03be72b3516da) | [`HARDENING.md`](https://github.com/chainguard-actions/devops-infra-action-pull-request/blob/v1.4.1/HARDENING.md) |
 
 ## Privacy
 
