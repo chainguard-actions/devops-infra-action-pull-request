@@ -1,0 +1,7 @@
+bash~=5.3
+curl~=8.24
+github-cli~=2.106
+git~=2.56
+jq~=1.8
+perl~=5.44
+python3~=3.14
